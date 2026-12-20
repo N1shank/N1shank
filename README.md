@@ -2,7 +2,7 @@
 
 **AI Engineer** building agents, backend services and integrations that hold up in production.
 
-I work on a Salesforce AI agent platform at **Clientell AI**, where I own the Auth service, the data pipelines behind the agent, and client integrations on MuleSoft and NetSuite. Outside work I build AI side projects and enter hackathons (a few wins so far).
+I work on a Salesforce AI agent platform at **Clientell AI**, where I own the Auth service, the data pipelines behind the agent, and client integrations on MuleSoft and NetSuite. Outside work I build AI side projects and enter hackathons.
 
 ---
 
