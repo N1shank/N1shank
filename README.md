@@ -28,7 +28,6 @@ I work on a Salesforce AI agent platform at **Clientell AI**, where I own the Au
 
 - **[MemoryLLM](https://github.com/N1shank/MemoryLLM)**: an AI assistant with long-term memory. Next.js streaming chat, FastAPI + Gemini tool calling over SSE, ChromaDB RAG, Notion MCP memory, deep research and scheduled agent workflows.
 - **Fine-tuning LLMs via Knowledge Graphs**: RAG pipeline on Neo4j and transformer models; improved factual consistency by 30% on healthcare data.
-- **YAN**: Telegram assistant that drafts Farcaster posts and opens them pre-filled for one-click casting.
 
 ## Hackathons
 
