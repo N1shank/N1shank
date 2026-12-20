@@ -2,7 +2,7 @@
 
 **AI Engineer** building agents, backend services and integrations that hold up in production.
 
-I work on a Salesforce AI agent platform at **Clientell AI**, where I own the Auth service, the data pipelines behind the agent, and client integrations on MuleSoft and NetSuite. Outside work I build AI side projects and enter hackathons.
+I work on a Salesforce AI agent platform at **Clientell AI**. Outside work I build AI side projects and enter hackathons.
 
 ---
 
@@ -12,16 +12,6 @@ I work on a Salesforce AI agent platform at **Clientell AI**, where I own the Au
 - **Backend:** Python, FastAPI, PostgreSQL, Redis, async pipelines on GCP Pub/Sub
 - **Auth and security:** OAuth/JWT, httpOnly cookies + CSRF, token encryption, SOC 2 evidence and security review fixes
 - **Integrations:** Salesforce (Bulk API 2.0, Apex, LWC), MuleSoft, NetSuite, HubSpot, Stripe
-
-## Selected work
-
-| What | Result |
-|---|---|
-| Salesforce Bulk API 2.0 migration for an AI agent | Validated on 100K-lead, 250 MB loads; agent never times out on long jobs |
-| Vulnerability cleanup for SOC 2 | AWS Inspector findings **963 → 3**, Dependabot alerts to zero across 9 services |
-| Auth session rebuild | JWT lifetime **30 days → 1 hour** with refresh rotation, OAuth tokens encrypted at rest |
-| Agent safety | Prompt-injection guardrails tuned on a 500-prompt test set, approval gate across 14 tool modules |
-| Salesforce ↔ NetSuite on MuleSoft | 8 API-led apps (Orders, Payments, Financials, Fulfillment, Account, etc.)  |
 
 ## Side projects
 
