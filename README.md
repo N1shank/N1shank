@@ -10,7 +10,7 @@ I work on a Salesforce AI agent platform at **Clientell AI**, where I own the Au
 
 - **AI agents:** OpenAI Agents SDK, Gemini tool calling, MCP, RAG, prompt-injection guardrails, human-in-the-loop approval gates, evals
 - **Backend:** Python, FastAPI, PostgreSQL, Redis, async pipelines on GCP Pub/Sub
-- **Auth and security:** OAuth/JWT, httpOnly cookies + CSRF, token encryption, SOC 2 evidence, AppExchange security review fixes
+- **Auth and security:** OAuth/JWT, httpOnly cookies + CSRF, token encryption, SOC 2 evidence and security review fixes
 - **Integrations:** Salesforce (Bulk API 2.0, Apex, LWC), MuleSoft, NetSuite, HubSpot, Stripe
 
 ## Selected work
